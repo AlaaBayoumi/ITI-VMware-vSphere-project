@@ -411,9 +411,4 @@ Example:
 
 ---
 
-# References
 
-- VMware vSphere Documentation
-- VMware Workstation Pro
-- VMware ESXi
-- VMware vCenter Server
